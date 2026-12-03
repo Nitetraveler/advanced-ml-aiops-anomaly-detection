@@ -1,0 +1,14 @@
+{
+  "top_feature": "roll_std_288",
+  "additivity_error": 1.0658141036401503e-14,
+  "top_alarm_time": "2014-02-03 06:25:00",
+  "top_alarm_probability": 0.3012600564810805,
+  "top_alarm_label": 0,
+  "base_log_odds": -2.2164724305719288,
+  "top_alarm_raw_margin": -0.8413047655065246,
+  "long_window_importance": 0.23579666842797664,
+  "short_window_importance": 0.09968446127337588,
+  "calendar_importance_share": 0.2533673907401317,
+  "shap_rows": 5370,
+  "shap_features": 17
+}
