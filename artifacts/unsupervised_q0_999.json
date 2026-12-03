@@ -1,0 +1,20 @@
+{
+  "autoencoder": {
+    "roc_auc": 0.8790816733075045,
+    "pr_auc": 0.31915040000203165,
+    "threshold": 0.33494690555334067,
+    "detected": true,
+    "fa_episodes": 3,
+    "fa_per_day": 0.1609238219407711,
+    "first_detection": "2014-02-09 12:10:00"
+  },
+  "isolation_forest": {
+    "roc_auc": 0.9904821391392286,
+    "pr_auc": 0.8749323097538944,
+    "threshold": 0.6627394321419018,
+    "detected": true,
+    "fa_episodes": 6,
+    "fa_per_day": 0.3218476438815422,
+    "first_detection": "2014-02-07 20:15:00"
+  }
+}

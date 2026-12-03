@@ -1,0 +1,6 @@
+PASS: Autoencoder architecture verified
+PASS: All 25 training epochs recorded
+PASS: Saved model reload verified
+PASS: Reconstruction graphic verified
+PASS: Event-level detection metrics
+Task 5 OK: AE ROC-AUC=0.879 detected=True, IF ROC-AUC=0.990

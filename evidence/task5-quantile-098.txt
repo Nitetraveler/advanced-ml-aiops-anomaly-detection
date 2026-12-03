@@ -1,0 +1,14 @@
+windows total=22660 train(normal)=15484 test=5370
+epoch  1 train_mse=0.496586 val_mse=0.522140
+epoch  5 train_mse=0.060103 val_mse=0.069743
+epoch 10 train_mse=0.024568 val_mse=0.027522
+epoch 15 train_mse=0.019548 val_mse=0.021887
+epoch 20 train_mse=0.018040 val_mse=0.019953
+epoch 25 train_mse=0.012294 val_mse=0.013400
+Autoencoder: {"roc_auc": 0.8790816733075045, "pr_auc": 0.31915040000203165, "threshold": 0.07610752269625667, "detected": true, "fa_episodes": 8, "fa_per_day": 0.42913019184205625, "first_detection": "2014-02-09 12:00:00"}
+Training Isolation Forest...
+IsolationFor: {"roc_auc": 0.9904821391392286, "pr_auc": 0.8749323097538944, "threshold": 0.6193534544199668, "detected": true, "fa_episodes": 6, "fa_per_day": 0.3218476438815422, "first_detection": "2014-02-07 15:40:00"}
+2026/12/03 18:08:20 INFO mlflow.tracking._tracking_service.client: 🏃 View run autoencoder-vs-iforest at: http://localhost:5000/#/experiments/1/runs/05aa76788c5c46f382ebba830c1284de.
+2026/12/03 18:08:20 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+MLflow run: 05aa76788c5c46f382ebba830c1284de
+Saved quantile experiment: 0.98

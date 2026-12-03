@@ -1,0 +1,10 @@
+ quantile            model  roc_auc   pr_auc  threshold  detected  fa_episodes  fa_per_day     first_detection
+    0.980      autoencoder 0.879082 0.319150   0.076108      True            8    0.429130 2014-02-09 12:00:00
+    0.980 isolation_forest 0.990482 0.874932   0.619353      True            6    0.321848 2014-02-07 15:40:00
+    0.995      autoencoder 0.879082 0.319150   0.177813      True            4    0.214565 2014-02-09 12:05:00
+    0.995 isolation_forest 0.990482 0.874932   0.648402      True           12    0.643695 2014-02-07 18:50:00
+    0.999      autoencoder 0.879082 0.319150   0.334947      True            3    0.160924 2014-02-09 12:10:00
+    0.999 isolation_forest 0.990482 0.874932   0.662739      True            6    0.321848 2014-02-07 20:15:00
+PASS: Threshold-independent ROC-AUC: autoencoder
+PASS: Threshold-independent ROC-AUC: isolation_forest
+PASS: All three quantile experiments completed
