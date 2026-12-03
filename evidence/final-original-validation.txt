@@ -1,0 +1,12 @@
+PASS  MLflow server healthy
+PASS  Task1 EDA
+PASS  Task2 baselines
+PASS  Task3 tuning
+PASS  Task3 registry alias
+PASS  Task4 SHAP
+PASS  Task5 autoencoder
+PASS  Task6 logs
+PASS  Task7 serving
+PASS  MLflow has 40 runs
+PASS  git history
+ALL CHECKS PASSED
