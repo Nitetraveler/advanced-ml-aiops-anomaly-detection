@@ -1,0 +1,32 @@
+Duplicate timestamp count: 12
+Rows: 22695  Range: 2013-12-02 21:15:00 -> 2014-02-19 15:25:00
+Median sampling interval: 0 days 00:05:00
+Anomaly windows:
+  2013-12-10 06:25 -> 2013-12-12 05:35
+  2013-12-15 17:50 -> 2013-12-17 17:00
+  2014-01-27 14:20 -> 2014-01-29 13:30
+  2014-02-07 14:55 -> 2014-02-09 14:05
+Labelled points: 2268 (10.0%)
+inner_train  rows= 13869 positives= 1134 rate=0.082
+inner_valid  rows=  3456 positives=  567 rate=0.164
+train        rows= 17325 positives= 1701 rate=0.098
+test         rows=  5370 positives=  567 rate=0.106
+
+Value summary:
+ count    22695.00
+mean        85.93
+std         13.75
+min          2.08
+25%         83.08
+50%         89.41
+75%         94.02
+max        108.51
+
+Running robust STL decomposition...
+STL residual std: 7.61
+Mean |residual| inside windows : 8.13
+Mean |residual| outside windows: 3.45
+ADF statistic=-7.649  p-value=0.0000
+Saved artifacts/eda_stl.png
+Saved artifacts/eda_summary.json
+Saved artifacts/eda_components.csv

@@ -1,0 +1,33 @@
+{
+  "rows": 22695,
+  "positives": 2268,
+  "positive_rate": 0.09993390614672835,
+  "anomaly_windows": 4,
+  "resid_in": 8.1299295146938,
+  "resid_out": 3.451858487953926,
+  "residual_std": 7.610808265351177,
+  "adf_statistic": -7.649054995842195,
+  "adf_pvalue": 1.809728517027841e-11,
+  "splits": {
+    "inner_train": {
+      "rows": 13869,
+      "positives": 1134,
+      "positive_rate": 0.08176508760545101
+    },
+    "inner_valid": {
+      "rows": 3456,
+      "positives": 567,
+      "positive_rate": 0.1640625
+    },
+    "train": {
+      "rows": 17325,
+      "positives": 1701,
+      "positive_rate": 0.09818181818181818
+    },
+    "test": {
+      "rows": 5370,
+      "positives": 567,
+      "positive_rate": 0.10558659217877095
+    }
+  }
+}
