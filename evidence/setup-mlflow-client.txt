@@ -1,0 +1,4 @@
+MLflow: 2.16.2
+Tracking URI: http://localhost:5000
+0 Default
+PASS: MLflow tracking client connected

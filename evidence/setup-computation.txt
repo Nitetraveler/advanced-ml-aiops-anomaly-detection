@@ -1,0 +1,4 @@
+PASS: XGBClassifier CPU training accuracy: 1.0
+PASS: LGBMClassifier CPU training accuracy: 1.0
+PASS: PyTorch CPU computation
+PASS: PyTorch and NumPy interoperability
