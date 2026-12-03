@@ -1,0 +1,14 @@
+/.venv/
+/data/
+/mlflow/
+/artifacts/*.joblib
+/artifacts/*.pt
+__pycache__/
+.pytest_cache/
+*.log
+*.pid
+.env
+.env.*
+*.pem
+*.key
+*.token
