@@ -72,12 +72,12 @@ sqlparse==0.6.1
 statsmodels==0.14.2
 sympy==1.14.0
 threadpoolctl==3.8.0
-torch @ file:///tmp/aiops-wheels/torch-2.4.1%2Bcpu-cp312-cp312-linux_x86_64.whl#sha256=8800deef0026011d502c0c256cc4b67d002347f63c3a38cd8e45f1f445c61364
+torch==2.4.1+cpu
 tqdm==4.70.1
 typing_extensions==4.16.0
 tzdata==2026.6
 urllib3==2.8.0
 Werkzeug==3.1.9
 wheel==0.48.0
-xgboost @ file:///tmp/aiops-wheels/xgboost-2.1.1-py3-none-manylinux_2_28_x86_64.whl#sha256=6475ca35dede1f87d1dc485b362caba08f69f6020f4440e97b167676a533850e
+xgboost==2.1.1
 zipp==4.1.2
