@@ -1,0 +1,115 @@
+Inner training: (13582, 17)
+Inner validation: (3456, 17)
+Full training: (17038, 17)
+Held-out test: (5370, 17)
+Trial 01/30: validation PR-AUC=0.534318
+2026/12/03 18:04:50 INFO mlflow.tracking._tracking_service.client: 🏃 View run trial-00 at: http://localhost:5000/#/experiments/1/runs/239a2ad72df64a918e84eef39b0fb07c.
+2026/12/03 18:04:50 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Trial 02/30: validation PR-AUC=0.491497
+2026/12/03 18:04:53 INFO mlflow.tracking._tracking_service.client: 🏃 View run trial-01 at: http://localhost:5000/#/experiments/1/runs/b40b2fb592a1407c8888b30444841b94.
+2026/12/03 18:04:53 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Trial 03/30: validation PR-AUC=0.496078
+2026/12/03 18:04:54 INFO mlflow.tracking._tracking_service.client: 🏃 View run trial-02 at: http://localhost:5000/#/experiments/1/runs/6378eace44fc440d847292005fbe0121.
+2026/12/03 18:04:54 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Trial 04/30: validation PR-AUC=0.568406
+2026/12/03 18:04:54 INFO mlflow.tracking._tracking_service.client: 🏃 View run trial-03 at: http://localhost:5000/#/experiments/1/runs/aff3dc7900f9411fa2372c3d0a0f532c.
+2026/12/03 18:04:54 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Trial 05/30: validation PR-AUC=0.543923
+2026/12/03 18:04:55 INFO mlflow.tracking._tracking_service.client: 🏃 View run trial-04 at: http://localhost:5000/#/experiments/1/runs/774c49032f6c4a91ab83c7fd14602f17.
+2026/12/03 18:04:55 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Trial 06/30: validation PR-AUC=0.435442
+2026/12/03 18:04:56 INFO mlflow.tracking._tracking_service.client: 🏃 View run trial-05 at: http://localhost:5000/#/experiments/1/runs/74d134b6875d44089d92e45460974fb4.
+2026/12/03 18:04:56 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Trial 07/30: validation PR-AUC=0.518103
+2026/12/03 18:04:56 INFO mlflow.tracking._tracking_service.client: 🏃 View run trial-06 at: http://localhost:5000/#/experiments/1/runs/4cc04f4637cc42a199dbc8eade395950.
+2026/12/03 18:04:56 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Trial 08/30: validation PR-AUC=0.514732
+2026/12/03 18:04:57 INFO mlflow.tracking._tracking_service.client: 🏃 View run trial-07 at: http://localhost:5000/#/experiments/1/runs/79ba9cacf86d4c2c9b8deb0e5c6026ef.
+2026/12/03 18:04:57 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Trial 09/30: validation PR-AUC=0.532093
+2026/12/03 18:04:57 INFO mlflow.tracking._tracking_service.client: 🏃 View run trial-08 at: http://localhost:5000/#/experiments/1/runs/afc2553f66914883a4bb8a82da5b5217.
+2026/12/03 18:04:57 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Trial 10/30: validation PR-AUC=0.570303
+2026/12/03 18:04:58 INFO mlflow.tracking._tracking_service.client: 🏃 View run trial-09 at: http://localhost:5000/#/experiments/1/runs/a0f5e948ba834edb8bd27fea18de0d38.
+2026/12/03 18:04:58 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Trial 11/30: validation PR-AUC=0.553654
+2026/12/03 18:04:59 INFO mlflow.tracking._tracking_service.client: 🏃 View run trial-10 at: http://localhost:5000/#/experiments/1/runs/a103e2d3b3cc49c78c7fe85315013a22.
+2026/12/03 18:04:59 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Trial 12/30: validation PR-AUC=0.506976
+2026/12/03 18:05:00 INFO mlflow.tracking._tracking_service.client: 🏃 View run trial-11 at: http://localhost:5000/#/experiments/1/runs/3e379fb2f33d4fc1a50070c4e21da07d.
+2026/12/03 18:05:00 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Trial 13/30: validation PR-AUC=0.530117
+2026/12/03 18:05:01 INFO mlflow.tracking._tracking_service.client: 🏃 View run trial-12 at: http://localhost:5000/#/experiments/1/runs/19f67596956c47bfbc01a958934f7d73.
+2026/12/03 18:05:01 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Trial 14/30: validation PR-AUC=0.519478
+2026/12/03 18:05:05 INFO mlflow.tracking._tracking_service.client: 🏃 View run trial-13 at: http://localhost:5000/#/experiments/1/runs/89725ad66383425c9f6674ebbc779aec.
+2026/12/03 18:05:05 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Trial 15/30: validation PR-AUC=0.619412
+2026/12/03 18:05:06 INFO mlflow.tracking._tracking_service.client: 🏃 View run trial-14 at: http://localhost:5000/#/experiments/1/runs/3a8d5dc899de46c6ba08f4ab58a3c394.
+2026/12/03 18:05:06 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Trial 16/30: validation PR-AUC=0.528890
+2026/12/03 18:05:07 INFO mlflow.tracking._tracking_service.client: 🏃 View run trial-15 at: http://localhost:5000/#/experiments/1/runs/7ab937bf87ce469a951964348444c30e.
+2026/12/03 18:05:07 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Trial 17/30: validation PR-AUC=0.534904
+2026/12/03 18:05:08 INFO mlflow.tracking._tracking_service.client: 🏃 View run trial-16 at: http://localhost:5000/#/experiments/1/runs/234597fb6a6041bd8d21f53411bbbec2.
+2026/12/03 18:05:08 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Trial 18/30: validation PR-AUC=0.557447
+2026/12/03 18:05:09 INFO mlflow.tracking._tracking_service.client: 🏃 View run trial-17 at: http://localhost:5000/#/experiments/1/runs/cc0a7cec617142b9a917e02ebbd1ee07.
+2026/12/03 18:05:09 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Trial 19/30: validation PR-AUC=0.521941
+2026/12/03 18:05:11 INFO mlflow.tracking._tracking_service.client: 🏃 View run trial-18 at: http://localhost:5000/#/experiments/1/runs/1ac37af5bc904203a7f0ad5359dc49d6.
+2026/12/03 18:05:11 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Trial 20/30: validation PR-AUC=0.497097
+2026/12/03 18:05:11 INFO mlflow.tracking._tracking_service.client: 🏃 View run trial-19 at: http://localhost:5000/#/experiments/1/runs/0180f4924ba94c05b1cedb9010434647.
+2026/12/03 18:05:11 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Trial 21/30: validation PR-AUC=0.487470
+2026/12/03 18:05:12 INFO mlflow.tracking._tracking_service.client: 🏃 View run trial-20 at: http://localhost:5000/#/experiments/1/runs/f5678e5200104dc3a5cc6ee2c0858905.
+2026/12/03 18:05:12 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Trial 22/30: validation PR-AUC=0.559325
+2026/12/03 18:05:12 INFO mlflow.tracking._tracking_service.client: 🏃 View run trial-21 at: http://localhost:5000/#/experiments/1/runs/1f70699141f14f6fbaa3a832e01793dd.
+2026/12/03 18:05:12 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Trial 23/30: validation PR-AUC=0.562310
+2026/12/03 18:05:13 INFO mlflow.tracking._tracking_service.client: 🏃 View run trial-22 at: http://localhost:5000/#/experiments/1/runs/1ab7b0d390d34b95a60f55a275e096bd.
+2026/12/03 18:05:13 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Trial 24/30: validation PR-AUC=0.596829
+2026/12/03 18:05:14 INFO mlflow.tracking._tracking_service.client: 🏃 View run trial-23 at: http://localhost:5000/#/experiments/1/runs/8992c1c8d68a4a12bd7a99491add7901.
+2026/12/03 18:05:14 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Trial 25/30: validation PR-AUC=0.590822
+2026/12/03 18:05:16 INFO mlflow.tracking._tracking_service.client: 🏃 View run trial-24 at: http://localhost:5000/#/experiments/1/runs/799decad433b4a8fbf60eb33e2e7fa8d.
+2026/12/03 18:05:16 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Trial 26/30: validation PR-AUC=0.556518
+2026/12/03 18:05:18 INFO mlflow.tracking._tracking_service.client: 🏃 View run trial-25 at: http://localhost:5000/#/experiments/1/runs/3d52bcc1b6c0415bbef6575c2392ae02.
+2026/12/03 18:05:18 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Trial 27/30: validation PR-AUC=0.583819
+2026/12/03 18:05:19 INFO mlflow.tracking._tracking_service.client: 🏃 View run trial-26 at: http://localhost:5000/#/experiments/1/runs/2224810bc0474c22866af801a9b5c1b7.
+2026/12/03 18:05:19 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Trial 28/30: validation PR-AUC=0.573880
+2026/12/03 18:05:20 INFO mlflow.tracking._tracking_service.client: 🏃 View run trial-27 at: http://localhost:5000/#/experiments/1/runs/5f408ef471b149faa0abe3a2535821f8.
+2026/12/03 18:05:20 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Trial 29/30: validation PR-AUC=0.474388
+2026/12/03 18:05:21 INFO mlflow.tracking._tracking_service.client: 🏃 View run trial-28 at: http://localhost:5000/#/experiments/1/runs/bf1cac9c321742f694b4da70fab09d37.
+2026/12/03 18:05:21 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Trial 30/30: validation PR-AUC=0.565284
+2026/12/03 18:05:22 INFO mlflow.tracking._tracking_service.client: 🏃 View run trial-29 at: http://localhost:5000/#/experiments/1/runs/acbd810e6a0145cebf992f2c8663ebaf.
+2026/12/03 18:05:22 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Best validation PR-AUC: 0.619412 (trial 14)
+Best parameters:
+{
+  "n_estimators": 250,
+  "learning_rate": 0.0010285022663326562,
+  "num_leaves": 26,
+  "min_child_samples": 46,
+  "subsample": 0.9182402312280954,
+  "colsample_bytree": 0.5890743630773815,
+  "reg_lambda": 0.0027335352381469224
+}
+Validation-selected threshold: 0.11668623908360186
+Test ROC-AUC=0.865407 Test PR-AUC=0.299267
+Successfully registered model 'machine-temp-anomaly'.
+2026/12/03 18:05:28 INFO mlflow.store.model_registry.abstract_store: Waiting up to 300 seconds for model version to finish creation. Model name: machine-temp-anomaly, version 1
+Created version '1' of model 'machine-temp-anomaly'.
+Downloading artifacts:   0%|          | 0/7 [00:00<?, ?it/s]Downloading artifacts:  14%|█▍        | 1/7 [00:00<00:00, 46.64it/s]Downloading artifacts:  29%|██▊       | 2/7 [00:00<00:00, 87.92it/s]Downloading artifacts:  43%|████▎     | 3/7 [00:00<00:00, 129.12it/s]Downloading artifacts:  57%|█████▋    | 4/7 [00:00<00:00, 115.47it/s]Downloading artifacts:  71%|███████▏  | 5/7 [00:00<00:00, 142.96it/s]Downloading artifacts:  86%|████████▌ | 6/7 [00:00<00:00, 152.89it/s]Downloading artifacts: 100%|██████████| 7/7 [00:00<00:00, 33.76it/s] Downloading artifacts: 100%|██████████| 7/7 [00:00<00:00, 33.76it/s]Downloading artifacts: 100%|██████████| 7/7 [00:00<00:00, 33.68it/s]
+2026/12/03 18:05:29 INFO mlflow.tracking._tracking_service.client: 🏃 View run optuna-lightgbm at: http://localhost:5000/#/experiments/1/runs/32c0501e539e49bfa90c5c3ebb2e5c40.
+2026/12/03 18:05:29 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Registered machine-temp-anomaly version 1 with alias 'champion'
+Saved tuned model and optimization evidence

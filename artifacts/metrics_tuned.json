@@ -1,0 +1,21 @@
+{
+  "test_roc_auc": 0.8654069087478762,
+  "test_pr_auc": 0.2992672189856488,
+  "best_val_pr_auc": 0.6194116405696328,
+  "best_params": {
+    "n_estimators": 250,
+    "learning_rate": 0.0010285022663326562,
+    "num_leaves": 26,
+    "min_child_samples": 46,
+    "subsample": 0.9182402312280954,
+    "colsample_bytree": 0.5890743630773815,
+    "reg_lambda": 0.0027335352381469224
+  },
+  "best_trial": 14,
+  "model_version": 1,
+  "n_trials": 30,
+  "parent_run_id": "32c0501e539e49bfa90c5c3ebb2e5c40",
+  "validation_selected_threshold": 0.11668623908360186,
+  "validation_best_f1": 0.7257575757570857,
+  "validation_test_gap": 0.32014442158398404
+}
