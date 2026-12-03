@@ -1,0 +1,33 @@
+PASS: 01_system_architecture.png
+PASS: 02_data_pipeline.png
+PASS: 03_temporal_validation.png
+PASS: 04_feature_architecture.png
+PASS: 05_gradient_boosting.png
+PASS: 06_autoencoder_architecture.png
+PASS: 07_mlflow_lifecycle.png
+PASS: 08_log_classifier.png
+PASS: 09_dataset_distribution.png
+PASS: 10_temporal_splits.png
+PASS: 11_stl_residual_analysis.png
+PASS: 12_baseline_roc_auc.png
+PASS: 13_baseline_pr_auc.png
+PASS: 14_optuna_optimization.png
+PASS: 15_autoencoder_learning.png
+PASS: 16_unsupervised_roc_auc.png
+PASS: 17_unsupervised_pr_auc.png
+PASS: 18_threshold_sensitivity.png
+PASS: 19_log_classifier_pr_auc.png
+PASS: 20_fold_local_audit.png
+PASS: 21_global_shap_importance.png
+PASS: 22_window_family_importance.png
+PASS: 23_calendar_dependence.png
+PASS: 24_shap_numerical_assurance.png
+PASS: 25_rest_schema_assurance.png
+PASS: 26_served_probabilities.png
+PASS: 27_temperature_nab.png
+PASS: 28_ec2_latency_nab.png
+PASS: 29_cross_series_comparison.png
+PASS: 30_completion_dashboard.png
+PASS: All 30 graphics verified
+PASS: Full HD resolution
+PASS: Author attribution configured
