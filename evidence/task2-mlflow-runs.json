@@ -1,0 +1,182 @@
+{
+  "runs": [
+    {
+      "info": {
+        "run_uuid": "c04c212329bb4761aa594c8b73c4f03f",
+        "experiment_id": "1",
+        "run_name": "baseline-lightgbm",
+        "user_id": "ubuntu",
+        "status": "FINISHED",
+        "start_time": 1796321027769,
+        "end_time": 1796321028944,
+        "artifact_uri": "mlflow-artifacts:/1/c04c212329bb4761aa594c8b73c4f03f/artifacts",
+        "lifecycle_stage": "active",
+        "run_id": "c04c212329bb4761aa594c8b73c4f03f"
+      },
+      "data": {
+        "metrics": [
+          {
+            "key": "roc_auc",
+            "value": 0.8602512171809139,
+            "timestamp": 1796321028929,
+            "step": 0
+          },
+          {
+            "key": "pr_auc",
+            "value": 0.27843215757970147,
+            "timestamp": 1796321028929,
+            "step": 0
+          },
+          {
+            "key": "f1_at_0.5",
+            "value": 0.005208333333333333,
+            "timestamp": 1796321028929,
+            "step": 0
+          },
+          {
+            "key": "fit_seconds",
+            "value": 1.059002161026001,
+            "timestamp": 1796321028929,
+            "step": 0
+          }
+        ],
+        "params": [
+          {
+            "key": "model",
+            "value": "lightgbm"
+          },
+          {
+            "key": "learning_rate",
+            "value": "0.05"
+          },
+          {
+            "key": "max_depth",
+            "value": "-1"
+          },
+          {
+            "key": "n_estimators",
+            "value": "300"
+          },
+          {
+            "key": "num_leaves",
+            "value": "31"
+          },
+          {
+            "key": "scale_pos_weight",
+            "value": "9.016460905349794"
+          }
+        ],
+        "tags": [
+          {
+            "key": "mlflow.user",
+            "value": "ubuntu"
+          },
+          {
+            "key": "mlflow.source.name",
+            "value": "src/train_baseline.py"
+          },
+          {
+            "key": "mlflow.source.type",
+            "value": "LOCAL"
+          },
+          {
+            "key": "mlflow.source.git.commit",
+            "value": "4af80a745a4e4cdcf70d1aacc46ad4c3141a88bf"
+          },
+          {
+            "key": "mlflow.runName",
+            "value": "baseline-lightgbm"
+          }
+        ]
+      },
+      "inputs": {}
+    },
+    {
+      "info": {
+        "run_uuid": "8b23b1cde64f406b836dbc083e7896b1",
+        "experiment_id": "1",
+        "run_name": "baseline-xgboost",
+        "user_id": "ubuntu",
+        "status": "FINISHED",
+        "start_time": 1796321026770,
+        "end_time": 1796321027723,
+        "artifact_uri": "mlflow-artifacts:/1/8b23b1cde64f406b836dbc083e7896b1/artifacts",
+        "lifecycle_stage": "active",
+        "run_id": "8b23b1cde64f406b836dbc083e7896b1"
+      },
+      "data": {
+        "metrics": [
+          {
+            "key": "roc_auc",
+            "value": 0.8302956595690304,
+            "timestamp": 1796321027699,
+            "step": 0
+          },
+          {
+            "key": "pr_auc",
+            "value": 0.23716804056202706,
+            "timestamp": 1796321027699,
+            "step": 0
+          },
+          {
+            "key": "f1_at_0.5",
+            "value": 0.0,
+            "timestamp": 1796321027699,
+            "step": 0
+          },
+          {
+            "key": "fit_seconds",
+            "value": 0.8384912014007568,
+            "timestamp": 1796321027699,
+            "step": 0
+          }
+        ],
+        "params": [
+          {
+            "key": "model",
+            "value": "xgboost"
+          },
+          {
+            "key": "learning_rate",
+            "value": "0.05"
+          },
+          {
+            "key": "max_depth",
+            "value": "5"
+          },
+          {
+            "key": "n_estimators",
+            "value": "300"
+          },
+          {
+            "key": "scale_pos_weight",
+            "value": "9.016460905349794"
+          }
+        ],
+        "tags": [
+          {
+            "key": "mlflow.user",
+            "value": "ubuntu"
+          },
+          {
+            "key": "mlflow.source.name",
+            "value": "src/train_baseline.py"
+          },
+          {
+            "key": "mlflow.source.type",
+            "value": "LOCAL"
+          },
+          {
+            "key": "mlflow.source.git.commit",
+            "value": "4af80a745a4e4cdcf70d1aacc46ad4c3141a88bf"
+          },
+          {
+            "key": "mlflow.runName",
+            "value": "baseline-xgboost"
+          }
+        ]
+      },
+      "inputs": {}
+    }
+  ]
+}

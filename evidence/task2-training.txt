@@ -1,0 +1,12 @@
+train=17038 test=5370 test positive rate=0.106 scale_pos_weight=9.02
+2026/12/03 18:03:45 INFO mlflow.tracking.fluent: Experiment with name 'aiops-machine-temp' does not exist. Creating a new experiment.
+Training xgboost...
+xgboost   ROC-AUC=0.830 PR-AUC=0.237 F1@0.5=0.000 fit=0.8s
+2026/12/03 18:03:47 INFO mlflow.tracking._tracking_service.client: 🏃 View run baseline-xgboost at: http://localhost:5000/#/experiments/1/runs/8b23b1cde64f406b836dbc083e7896b1.
+2026/12/03 18:03:47 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Training lightgbm...
+lightgbm  ROC-AUC=0.860 PR-AUC=0.278 F1@0.5=0.005 fit=1.1s
+2026/12/03 18:03:48 INFO mlflow.tracking._tracking_service.client: 🏃 View run baseline-lightgbm at: http://localhost:5000/#/experiments/1/runs/c04c212329bb4761aa594c8b73c4f03f.
+2026/12/03 18:03:48 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+Saved artifacts/metrics_baseline.json
+Saved artifacts/baseline_predictions.csv

@@ -1,0 +1,29 @@
+Feature shape: (22408, 17)
+Label shape: (22408,)
+Positive labels: 2268
+Duplicate timestamps retained: 12
+01. value
+02. lag_1
+03. lag_3
+04. lag_6
+05. lag_12
+06. diff_1
+07. diff_12
+08. roll_mean_12
+09. roll_std_12
+10. roll_mean_36
+11. roll_std_36
+12. roll_mean_288
+13. roll_std_288
+14. zscore_288
+15. dev_from_mean_36
+16. hour
+17. dayofweek
+PASS: Prefix invariance at 1000 rows
+PASS: Prefix invariance at 5000 rows
+PASS: Prefix invariance at 10000 rows
+PASS: Prefix invariance at 20000 rows
+PASS: Chronological train/test separation
+PASS: Duplicate-safe label alignment
+PASS: All 17 features verified
+PASS: No future-data leakage in feature generation

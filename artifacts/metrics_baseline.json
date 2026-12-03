@@ -1,0 +1,22 @@
+{
+  "xgboost": {
+    "roc_auc": 0.8302956595690304,
+    "pr_auc": 0.23716804056202706,
+    "f1_at_0.5": 0.0,
+    "fit_seconds": 0.8384912014007568
+  },
+  "lightgbm": {
+    "roc_auc": 0.8602512171809139,
+    "pr_auc": 0.27843215757970147,
+    "f1_at_0.5": 0.005208333333333333,
+    "fit_seconds": 1.059002161026001
+  },
+  "test_positive_rate": 0.10558659217877095,
+  "train_rows": 17038,
+  "test_rows": 5370,
+  "scale_pos_weight": 9.016460905349794,
+  "run_ids": {
+    "xgboost": "8b23b1cde64f406b836dbc083e7896b1",
+    "lightgbm": "c04c212329bb4761aa594c8b73c4f03f"
+  }
+}
