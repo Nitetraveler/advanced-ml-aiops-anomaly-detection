@@ -1,0 +1,12 @@
+Downloading artifacts:   0%|          | 0/7 [00:00<?, ?it/s]Downloading artifacts:  14%|█▍        | 1/7 [00:00<00:00, 9078.58it/s]Downloading artifacts:  29%|██▊       | 2/7 [00:00<00:00, 6610.41it/s]Downloading artifacts:  43%|████▎     | 3/7 [00:00<00:00, 7173.84it/s]Downloading artifacts:  57%|█████▋    | 4/7 [00:00<00:00, 7832.50it/s]Downloading artifacts:  71%|███████▏  | 5/7 [00:00<00:00, 8302.26it/s]Downloading artifacts:  86%|████████▌ | 6/7 [00:00<00:00, 8713.93it/s]Downloading artifacts: 100%|██████████| 7/7 [00:00<00:00, 146.30it/s] Downloading artifacts: 100%|██████████| 7/7 [00:00<00:00, 145.66it/s]
+2026/12/03 18:10:09 INFO mlflow.models.flavor_backend_registry: Selected backend for flavor 'python_function'
+Downloading artifacts:   0%|          | 0/7 [00:00<?, ?it/s]Downloading artifacts:  14%|█▍        | 1/7 [00:00<00:00, 159.51it/s]Downloading artifacts:  29%|██▊       | 2/7 [00:00<00:00, 192.57it/s]Downloading artifacts:  43%|████▎     | 3/7 [00:00<00:00, 50.36it/s] Downloading artifacts:  57%|█████▋    | 4/7 [00:00<00:00, 51.81it/s]Downloading artifacts:  71%|███████▏  | 5/7 [00:00<00:00, 47.79it/s]Downloading artifacts:  71%|███████▏  | 5/7 [00:00<00:00, 47.79it/s]Downloading artifacts:  86%|████████▌ | 6/7 [00:00<00:00, 47.79it/s]Downloading artifacts: 100%|██████████| 7/7 [00:00<00:00, 47.79it/s]Downloading artifacts: 100%|██████████| 7/7 [00:00<00:00, 56.73it/s]
+2026/12/03 18:10:09 INFO mlflow.pyfunc.backend: === Running command 'exec gunicorn --timeout=60 -b 127.0.0.1:5001 -w 1 ${GUNICORN_CMD_ARGS} -- mlflow.pyfunc.scoring_server.wsgi:app'
+[2026-12-03 18:10:09 +0000] [50686] [INFO] Starting gunicorn 23.0.0
+[2026-12-03 18:10:09 +0000] [50686] [INFO] Listening at: http://127.0.0.1:5001 (50686)
+[2026-12-03 18:10:09 +0000] [50686] [INFO] Using worker: sync
+[2026-12-03 18:10:09 +0000] [50691] [INFO] Booting worker with pid: 50691
+2026/12/03 18:10:14 WARNING mlflow.pyfunc.scoring_server: If using `instances` as input key, we internally convert the data type from `records` (List[Dict]) type to `list` (Dict[str, List]) type if the data is a pandas dataframe representation. This might cause schema changes. Please use `inputs` to avoid this conversion.
+
+2026/12/03 18:12:30 WARNING mlflow.pyfunc.scoring_server: If using `instances` as input key, we internally convert the data type from `records` (List[Dict]) type to `list` (Dict[str, List]) type if the data is a pandas dataframe representation. This might cause schema changes. Please use `inputs` to avoid this conversion.
+

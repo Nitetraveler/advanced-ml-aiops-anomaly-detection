@@ -1,0 +1,7 @@
+Actual labels:       [0, 0, 0, 1, 1]
+Local predictions:   [0, 0, 0, 0, 0]
+Served predictions:  [0, 0, 0, 0, 0]
+PASS: Five valid binary predictions
+PASS: Local and REST predictions identical
+PASS: Shared feature engineering
+Task 7 OK

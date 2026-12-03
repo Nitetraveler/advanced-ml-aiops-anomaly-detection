@@ -1,0 +1,19 @@
+Actual error code: INVALID_PARAMETER_VALUE
+Actual message: Failed to predict data '       lag_1      lag_3      lag_6  ...  dev_from_mean_36  hour  dayofweek
+0  89.096829  89.096492  90.967326  ...         -1.099603   0.0        5.0
+1  89.486946  89.160118  90.898985  ...         -1.806090   0.0        5.0
+2  88.768190  89.096829  89.306469  ...         -0.829179   0.0        5.0
+3  35.876122  36.524231  36.938413  ...         -2.592371   7.0        5.0
+4  28.515002  27.882221  28.139660  ...          1.398243  15.0        5.0
+
+[5 rows x 16 columns]'. 
+Error: Failed to enforce schema of data '       lag_1      lag_3      lag_6  ...  dev_from_mean_36  hour  dayofweek
+0  89.096829  89.096492  90.967326  ...         -1.099603   0.0        5.0
+1  89.486946  89.160118  90.898985  ...         -1.806090   0.0        5.0
+2  88.768190  89.096829  89.306469  ...         -0.829179   0.0        5.0
+3  35.876122  36.524231  36.938413  ...         -2.592371   7.0        5.0
+4  28.515002  27.882221  28.139660  ...          1.398243  15.0        5.0
+
+[5 rows x 16 columns]' with schema '['value': double (required), 'lag_1': double (required), 'lag_3': double (required), 'lag_6': double (required), 'lag_12': double (required), 'diff_1': double (required), 'diff_12': double (required), 'roll_mean_12': double (required), 'roll_std_12': double (required), 'roll_mean_36': double (required), 'roll_std_36': double (required), 'roll_mean_288': double (required), 'roll_std_288': double (required), 'zscore_288': double (required), 'dev_from_mean_36': double (required), 'hour': double (required), 'dayofweek': double (required)]'. Error: Model is missing inputs ['value'].
+PASS: Missing required feature rejected
+PASS: Schema enforcement verified

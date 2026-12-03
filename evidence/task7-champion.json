@@ -1,0 +1,17 @@
+{
+  "model_version": {
+    "name": "machine-temp-anomaly",
+    "version": "1",
+    "creation_timestamp": 1796321128358,
+    "last_updated_timestamp": 1796321128358,
+    "current_stage": "None",
+    "description": "",
+    "source": "mlflow-artifacts:/1/32c0501e539e49bfa90c5c3ebb2e5c40/artifacts/model",
+    "run_id": "32c0501e539e49bfa90c5c3ebb2e5c40",
+    "status": "READY",
+    "run_link": "",
+    "aliases": [
+      "champion"
+    ]
+  }
+}
