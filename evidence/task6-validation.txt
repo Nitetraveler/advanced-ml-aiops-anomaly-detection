@@ -1,0 +1,6 @@
+PASS: Both log classifier variants
+PASS: Five-fold stratified CV
+PASS: Sparse float32 feature matrices
+PASS: All 2000 predictions preserved
+PASS: Deployment reflection completed
+Task 6 OK: {'content+metadata': 0.996, 'content_only': 0.995}

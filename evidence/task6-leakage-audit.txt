@@ -1,0 +1,20 @@
+PASS: content+metadata fold 1: preprocessing fitted on training fold only
+PASS: content+metadata fold 2: preprocessing fitted on training fold only
+PASS: content+metadata fold 3: preprocessing fitted on training fold only
+PASS: content+metadata fold 4: preprocessing fitted on training fold only
+PASS: content+metadata fold 5: preprocessing fitted on training fold only
+PASS: content_only fold 1: preprocessing fitted on training fold only
+PASS: content_only fold 2: preprocessing fitted on training fold only
+PASS: content_only fold 3: preprocessing fitted on training fold only
+PASS: content_only fold 4: preprocessing fitted on training fold only
+PASS: content_only fold 5: preprocessing fitted on training fold only
+{
+  "content+metadata": {
+    "pr_auc": 0.9964209395959516,
+    "f1": 0.9757785467128027
+  },
+  "content_only": {
+    "pr_auc": 0.9949656877920003,
+    "f1": 0.9757785467128027
+  }
+}

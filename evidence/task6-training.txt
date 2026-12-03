@@ -1,0 +1,8 @@
+content+metadata  features= 341 PR-AUC=0.996421 F1=0.975779
+Top by gain: ['Level_FATAL', 'tok_data', 'tok_program', 'tok_ciostream', 'tok_rts']
+2026/12/03 18:08:57 INFO mlflow.tracking._tracking_service.client: 🏃 View run logs-content_metadata at: http://localhost:5000/#/experiments/1/runs/12b5467acca344caa335ab880a722f11.
+2026/12/03 18:08:57 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+content_only      features= 331 PR-AUC=0.994966 F1=0.975779
+Top by gain: ['tok_data', 'tok_ciostream', 'tok_lustre', 'tok_reason', 'tok_network']
+2026/12/03 18:08:58 INFO mlflow.tracking._tracking_service.client: 🏃 View run logs-content_only at: http://localhost:5000/#/experiments/1/runs/7b9dc5e970544d47916cba2556cbc980.
+2026/12/03 18:08:58 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.

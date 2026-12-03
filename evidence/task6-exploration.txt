@@ -1,0 +1,9 @@
+Columns: ['LineId', 'Label', 'Timestamp', 'Date', 'Node', 'Time', 'NodeRepeat', 'Type', 'Component', 'Level', 'Content', 'EventId', 'EventTemplate', 'is_alert']
+Alerts: 143 of 2000
+is_alert     0    1
+Level              
+ERROR       41    0
+FATAL      204  143
+INFO      1597    0
+SEVERE       7    0
+WARNING      8    0
