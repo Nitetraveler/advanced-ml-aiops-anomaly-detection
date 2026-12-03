@@ -1,0 +1,7 @@
+series,detector,nab_score,windows,detected,false_alarm_episodes,first_detections
+temperature,forecast,-0.10000000000000009,1,1,10,['2014-02-09 12:00:00']
+temperature,ae,0.56,1,1,4,['2014-02-09 12:30:00']
+temperature,lgbm,-1.2000000000000002,1,1,20,['2014-02-07 15:00:00']
+ec2_latency,forecast,1.89,2,2,1,"['2014-03-18 23:00:00', '2014-03-20 23:30:00']"
+ec2_latency,ae,1.89,2,2,1,"['2014-03-18 23:00:00', '2014-03-21 03:30:00']"
+ec2_latency,lgbm,1.67,2,2,3,"['2014-03-18 17:30:00', '2014-03-20 21:30:00']"

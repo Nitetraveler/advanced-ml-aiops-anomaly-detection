@@ -1,0 +1,10 @@
+PASS: nab_temperature_forecast -0.10000000000000009
+PASS: nab_temperature_ae 0.56
+PASS: nab_temperature_lgbm -1.2000000000000002
+PASS: nab_ec2_latency_forecast 1.89
+PASS: nab_ec2_latency_ae 1.89
+PASS: nab_ec2_latency_lgbm 1.67
+PASS: Both NAB series evaluated
+PASS: All three detectors evaluated
+PASS: Six metrics in one MLflow run
+PASS: Written transfer comparison completed

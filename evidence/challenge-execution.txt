@@ -1,0 +1,85 @@
+========== CALIBRATE FORECAST THRESHOLD ==========
+Forecast threshold: 4.0
+AE threshold: 0.17781301118433376
+LightGBM threshold: 0.11668623908360186
+========== EVALUATE SOURCE SERIES ==========
+
+temperature: 896 common 30-minute evaluation bins
+{
+  "forecast": {
+    "nab_score": -0.10000000000000009,
+    "windows": 1,
+    "detected": 1,
+    "false_alarm_episodes": 10,
+    "first_detections": [
+      "2014-02-09 12:00:00"
+    ]
+  },
+  "ae": {
+    "nab_score": 0.56,
+    "windows": 1,
+    "detected": 1,
+    "false_alarm_episodes": 4,
+    "first_detections": [
+      "2014-02-09 12:30:00"
+    ]
+  },
+  "lgbm": {
+    "nab_score": -1.2000000000000002,
+    "windows": 1,
+    "detected": 1,
+    "false_alarm_episodes": 20,
+    "first_detections": [
+      "2014-02-07 15:00:00"
+    ]
+  }
+}
+========== EVALUATE SECOND SERIES ==========
+Second series range: 2014-03-07 03:41:00 2014-03-21 03:41:00
+Second series cutoff: 2014-03-15 13:16:00
+Second series sampling interval: 0 days 00:05:00
+
+ec2_latency: 270 common 30-minute evaluation bins
+{
+  "forecast": {
+    "nab_score": 1.89,
+    "windows": 2,
+    "detected": 2,
+    "false_alarm_episodes": 1,
+    "first_detections": [
+      "2014-03-18 23:00:00",
+      "2014-03-20 23:30:00"
+    ]
+  },
+  "ae": {
+    "nab_score": 1.89,
+    "windows": 2,
+    "detected": 2,
+    "false_alarm_episodes": 1,
+    "first_detections": [
+      "2014-03-18 23:00:00",
+      "2014-03-21 03:30:00"
+    ]
+  },
+  "lgbm": {
+    "nab_score": 1.67,
+    "windows": 2,
+    "detected": 2,
+    "false_alarm_episodes": 3,
+    "first_detections": [
+      "2014-03-18 17:30:00",
+      "2014-03-20 21:30:00"
+    ]
+  }
+}
+2026/12/03 18:11:16 INFO mlflow.tracking._tracking_service.client: 🏃 View run challenge-nab-score at: http://localhost:5000/#/experiments/1/runs/b44f6b536ced41e18bcd0d906e02c6c9.
+2026/12/03 18:11:16 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://localhost:5000/#/experiments/1.
+
+Challenge run: b44f6b536ced41e18bcd0d906e02c6c9
+     series detector  nab_score  windows  detected  false_alarm_episodes                           first_detections
+temperature forecast      -0.10        1         1                    10                      [2014-02-09 12:00:00]
+temperature       ae       0.56        1         1                     4                      [2014-02-09 12:30:00]
+temperature     lgbm      -1.20        1         1                    20                      [2014-02-07 15:00:00]
+ec2_latency forecast       1.89        2         2                     1 [2014-03-18 23:00:00, 2014-03-20 23:30:00]
+ec2_latency       ae       1.89        2         2                     1 [2014-03-18 23:00:00, 2014-03-21 03:30:00]
+ec2_latency     lgbm       1.67        2         2                     3 [2014-03-18 17:30:00, 2014-03-20 21:30:00]
